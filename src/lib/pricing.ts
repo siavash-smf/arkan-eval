@@ -6,6 +6,8 @@ import type { Usage } from "./ai";
  */
 export const PRICES: Record<string, { in: number; out: number }> = {
   "google/gemini-3.5-flash": { in: 0.3, out: 2.5 },
+  "google/gemini-3.8-flash": { in: 0.825, out: 4.125 },
+  // google/gemini-2.5-flash دیگر در OpenRouter نیست (آذر ۱۴۰۵)؛ ردیفش برای گزارش‌های قدیمی می‌ماند.
   "google/gemini-2.5-flash": { in: 0.3, out: 2.5 },
   "google/gemini-3.1-flash-lite": { in: 0.1, out: 0.4 },
   "anthropic/claude-haiku-4.5": { in: 1.0, out: 5.0 },

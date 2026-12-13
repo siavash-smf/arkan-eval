@@ -35,7 +35,7 @@
 
 ```
 هدف:  https://arkan-website-chatbot.vercel.app/api/chat
-داور: google/gemini-2.5-flash
+داور: google/gemini-2.5-flash   (در زمان این دو اجرا؛ حالا پیش‌فرض gemini-3.8-flash است)
 
                       خط پایه        بعد از اصلاح
                    ۱۸ ژوئیه ۲۰۲۶     ۸ سپتامبر ۲۰۲۶
@@ -557,7 +557,7 @@ export const DIMENSION_WEIGHTS = {
 | `OPENROUTER_API_KEY` | ✅ | کلید داور |
 | `TARGET_CHAT_URL` | ✅ | آدرس چت‌باتی که سنجیده می‌شود |
 | `OPENROUTER_BASE_URL` | — | پیش‌فرض openrouter v1 |
-| `JUDGE_MODEL` | — | پیش‌فرض `google/gemini-2.5-flash` |
+| `JUDGE_MODEL` | — | پیش‌فرض `google/gemini-3.8-flash` (مدل قبلی، `gemini-2.5-flash`، آذر ۱۴۰۵ از OpenRouter حذف شد) |
 | `NEXT_PUBLIC_SUPABASE_URL` | — | بدون آن، حافظه |
 | `SUPABASE_SERVICE_ROLE_KEY` | — | همراه بالایی |
 | `ARKAN_SUPABASE_URL` | — | دیتابیس زنده‌ی آرکان، برای بخش تولید |
@@ -576,7 +576,7 @@ export const DIMENSION_WEIGHTS = {
 
 **RLS بدون policy.** هر دو جدول `enable row level security` دارند با صفر policy — عمدی. یعنی کلاینت anon هیچ چیز نمی‌بیند و همه‌ی دسترسی از سرور با service role است. اگر کلاینت anon اضافه کردید، policy هم بنویسید.
 
-**هزینه.** هر کیس ۴ فراخوانی داور می‌خورد. اجرای کامل ۳۲ کیس ≈ ‎$۰٫۱۹ با `gemini-2.5-flash`. برای تمرین از `--limit` استفاده کنید.
+**هزینه.** هر کیس ۴ فراخوانی داور می‌خورد. اجرای کامل ۳۲ کیس با `gemini-2.5-flash` حدود ‎$۰٫۱۹ می‌شد؛ `gemini-3.8-flash` گران‌تر است (۲ تا ۳ برابر به‌ازای هر توکن)، پس حدود ‎$۰٫۴ تا ‎$۰٫۵ حساب کنید. برای تمرین از `--limit` استفاده کنید.
 
 ---
 

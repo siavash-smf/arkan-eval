@@ -16,7 +16,7 @@ export function isConfigured(): boolean {
 }
 
 export function judgeModelId(): string {
-  return process.env.JUDGE_MODEL || "google/gemini-2.5-flash";
+  return process.env.JUDGE_MODEL || "google/gemini-3.8-flash";
 }
 
 function getOpenRouter() {
